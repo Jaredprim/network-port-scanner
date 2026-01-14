@@ -1,0 +1,11 @@
+Scan Time: 2026-01-14 14:44:00
+Target IP: 127.0.0.1
+==================================================
+
+[OPEN ] Port  8000 | Unknown  | No special risk note.
+
+==================================================
+RISK SUMMARY
+Open ports found: 1
+Open port list: 8000
+No risky ports detected (based on this tool’s simple rules).

@@ -1,0 +1,31 @@
+# Basic Network Port Scanner + Risk Report
+
+## Purpose
+This project is just a simple cybersecurity tool that scans a target (IP or hostname) for open ports, labels common services, and prints a simple risk summary. It also saves results to a log file.
+
+**Note:** For learning only. Scan systems you own or have permission to test.
+
+## Features
+- Accepts IP addresses or hostnames (ex: `127.0.0.1` or `localhost`)
+- Scan modes:
+  - Quick scan (common ports)
+  - Web scan (80, 443)
+  - Custom port list (ex: `22,80,443,8000`)
+- Adjustable scan speed (timeout per port)
+- Risk summary for potentially risky ports (simple rules)
+- Saves results to `scan_results.txt`
+
+## How It Works (Simple)
+The program tries to connect to each port on the target using a TCP socket:
+- If the connection succeeds → the port is likely **OPEN**
+- If it fails → it’s **CLOSED**
+Then it prints results and generates a short risk summary.
+
+## How to Run
+1. Open a terminal inside this folder
+2. Run:
+
+
+python3 scanner.py
+
+

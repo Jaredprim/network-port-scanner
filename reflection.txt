@@ -1,0 +1,14 @@
+```txt
+Reflection 
+
+This project helped me understand how systems expose services through ports and why open ports can increase an attacker’s options. I learned how to use sockets to test if a port is open and how to document results in a way that resembles a basic security report.
+
+If I improve this project later, I would add better input validation, scan larger custom ranges safely, and expand risk notes based on real-world security best practices.
+Step 6C: Resume bullet (copy/paste)
+
+
+
+
+
+
+
